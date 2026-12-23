@@ -5,6 +5,14 @@ Concurrent Programming coursework (6SENG006W, Java 21) containing both **CLI** (
 1. **HospitalBookingSystem** — Northbridge Regional Health Trust appointment booking simulation using Virtual Threads, `ExecutorService`, `Callable`/`Future`, and `AtomicInteger`.
 2. **LatePlateKitchen** — Northbridge Students’ Union kitchen simulation using `BlockingQueue`, `Runnable`, `Thread` start/`join`, `volatile` flags, `AtomicInteger`, and automatic Day/Night chef rotation.
 
+## Demos
+
+### Hospital Booking System
+![Hospital Booking System Demo](FullStack/HospitalBookingSystem/hospital-booking-demo.gif)
+
+### The Late Plate Kitchen
+![The Late Plate Kitchen Demo](FullStack/LatePlateKitchen/late-plate-kitchen-demo.gif)
+
 ## Structure
 ```
 concurrentCW/
